@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073792103562",
+    "project_id": "nexa-38336",
+    "storage_bucket": "nexa-38336.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073792103562:android:a362c9552f18f25eebe973",
+        "android_client_info": {
+          "package_name": "com.example.nexa_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZI0deTu6lnWp_TiQFmqxGvEMYndLacNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
